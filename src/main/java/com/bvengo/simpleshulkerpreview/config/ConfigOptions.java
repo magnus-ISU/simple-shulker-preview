@@ -16,7 +16,7 @@ public class ConfigOptions implements ConfigData {
      */
     @ConfigEntry.Gui.Tooltip()
     @ConfigEntry.Gui.EnumHandler(option = ConfigEntry.Gui.EnumHandler.EnumDisplayOption.BUTTON)
-    public IconDisplayOption displayIcon = IconDisplayOption.FIRST;
+    public IconDisplayOption displayIcon = IconDisplayOption.UNIQUE;
 
     /**
      * Whether to use the custom name to determine the icon
@@ -31,7 +31,7 @@ public class ConfigOptions implements ConfigData {
     /** x, y, z offsets and scale */
     @ConfigEntry.Gui.CollapsibleObject()
     @ConfigEntry.Gui.Tooltip()
-    public IconPositionOptions iconPositionOptionsGeneral = new IconPositionOptions(12, 4, 10);
+    public IconPositionOptions iconPositionOptionsGeneral = new IconPositionOptions(8, 8, 16);
 
     /** Stack size bounds */
     @ConfigEntry.Gui.CollapsibleObject()
@@ -48,7 +48,7 @@ public class ConfigOptions implements ConfigData {
 
     /** Hide the capacity bar when no icon is displayed. */
     @ConfigEntry.Gui.Tooltip()
-    public boolean hideCapacityIfNoIcon = true;
+    public boolean hideCapacityIfNoIcon = false;
 
     @ConfigEntry.Gui.CollapsibleObject()
     @ConfigEntry.Gui.Tooltip()
